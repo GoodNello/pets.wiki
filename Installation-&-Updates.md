@@ -6,7 +6,7 @@ Either clone the repo or [unpack the zip](https://github.com/GoodNello/pets/rele
 
 Then, in the shell, set yourself in your main OctoberCMS directory and do `php artisan october:up`. This will install the plugin.
 
-Once the migration has finished, log in the backend of OctoberCMS and go to the settings page. Search for "Pets" in the search box and make yourself feel at home.
+Once the migration has finished, log into the backend of OctoberCMS and go to the settings page. Search for "Pets" in the search box and make yourself feel at home.
 
 Then, head to "CMS" and create two pages, one for the profile component and one for manager. In the manager one, just add the component in the page. In the profile one, you need to set the slug as `/pet/:id`, otherwise the plugin might not work as expected.
 
