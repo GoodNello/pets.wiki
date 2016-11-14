@@ -12,6 +12,10 @@ Then, head to "CMS" and create two pages, one for the profile component and one 
 
 That's it!
 
+## Updates
+
+When a new version is available, either `git pull` or unpack the zip in the same folder of your installation. Then, just do `php artisan october:up` as you would do to install the plugin.
+
 ## Bug reports
 
 If you found a bug, please open a issue using GitHub.
