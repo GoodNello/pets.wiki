@@ -1,6 +1,6 @@
 ## Installation
 
-Either clone the repo or unpack the zip into 
+Either clone the repo or [unpack the zip](https://github.com/GoodNello/pets/releases) into 
 
 > {{ your_octobercms_directory }}/plugins/goodnello/pets
 
